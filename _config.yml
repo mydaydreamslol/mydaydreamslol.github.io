@@ -32,7 +32,7 @@ sass:
   style: compressed # Style compression
 permalink: pretty  # Permalink style (/YYYY/MM/DD/page-name/)
 excerpt_separator: <!-- more --> # Marks end of excerpt in posts
-timezone: Europe/London # Timezone for blog posts and alike
+timezone: America/Sao_Paulo # Timezone for blog posts and alike
 
 # 5. Collections
 collections:
@@ -64,4 +64,4 @@ logo: "/assets/logo.svg" # Site logo
 description: "Hi!" # Site description and default description
 url: "[https://melancoli.co](https://melancoli.co)" # Site url
 baseurl: ""
-lang: en-GB
+lang: pt-BR
