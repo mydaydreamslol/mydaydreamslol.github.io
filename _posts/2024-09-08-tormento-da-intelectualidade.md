@@ -1,6 +1,5 @@
 ---
 title: Tormento da Intelectualidade
-category: Fragmento
 ---
 
 A certeza da modestiza é um tanto quanto irreal, acredito que fui concebido com uma capacidade cognitiva mais "aguçada", no entanto, isso pode ser facilmente descartada como uma vantagem, aos alheios se torna um abismo imensurável entre a composição de saberes, não é como necessariamente atuasse como impasse para uma superioridade, mas sim para uma desilusão entre o ordinário e extraordinário.
