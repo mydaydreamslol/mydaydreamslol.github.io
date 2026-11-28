@@ -40,6 +40,9 @@ collections:
     title: Melancoli.co # Needed for Siteleaf
     output: true
     description: "Somehow i can write about few things." # The post list page content
+  ocultos:
+    output: true
+    permalink: /:name/
 
 # 6. Jekyll collections settings
 defaults:
@@ -55,7 +58,12 @@ defaults:
       type: posts
     values:
       layout: post # Default layout
-
+  -
+    scope:
+      path: ""
+      type: ocultos
+    values:
+      layout: post # Default layout
 # 7. Site settings
 encoding: utf-8 # Make sure the encoding is right
 title: "Melancoli.co" # Site name or title
