@@ -1,10 +1,10 @@
 // Colours
-$bodyColour: #2E2E2E;
-$headingColour: #1A1A1A;
-$linkColour: #8C3B2B; // Se preferir verde musgo, troque por #4A5D4E
-$hoverColour: darken($linkColour, 10%);
-$captionColour: lighten($headingColour, 45%);
+$bodyColour: #C8C4BC;
+$headingColour: #F0ECE4;
+$linkColour: #C9A87C;
+$hoverColour: lighten($linkColour, 10%);
+$captionColour: darken($bodyColour, 25%);
 $white: #fff;
 
-$backgroundColour: #F7F4EF;
-$codeBackgroundColour: darken($backgroundColour, 5%);
+$backgroundColour: #141414;
+$codeBackgroundColour: lighten($backgroundColour, 6%);
