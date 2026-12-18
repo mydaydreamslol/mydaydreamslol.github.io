@@ -39,7 +39,7 @@ collections:
   posts:
     title: Melancoli.co # Needed for Siteleaf
     output: true
-    description: "Somehow i can write about few things." # The post list page content
+    description: "A beautiful tragedy" # The post list page content
   ocultos:
     output: true
     permalink: /:name/
